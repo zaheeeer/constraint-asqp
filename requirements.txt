@@ -1,0 +1,10 @@
+# experiment (GPU; the paper's runs used PyTorch 2.10.0, CUDA 12.8, one Tesla T4)
+torch
+transformers==4.57.1
+sentencepiece==0.2.0
+tokenizers==0.22.2
+huggingface-hub==0.34.4
+# verification and figures (CPU only)
+numpy
+pandas
+matplotlib
