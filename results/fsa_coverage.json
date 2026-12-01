@@ -1,0 +1,159 @@
+{
+ "rest15/dev": {
+  "sentences": 209,
+  "gold_quads": 347,
+  "sentence_coverage_pct": 99.04,
+  "unreachable_quads": 2,
+  "cases": [
+   {
+    "sentence": "Do n't judge this place prima facie , you have to try it to believe it , a home away from home for the literate heart .",
+    "gold": [
+     [
+      "place",
+      "restaurant general",
+      "positive",
+      "try it and believe it"
+     ]
+    ],
+    "unreachable_quads": [
+     [
+      "place",
+      "restaurant general",
+      "positive",
+      "try it and believe it"
+     ]
+    ]
+   },
+   {
+    "sentence": "Service was devine , oysters where a sensual as they come , and the price ca n't be beat ! ! !",
+    "gold": [
+     [
+      "Service",
+      "service general",
+      "positive",
+      "devine"
+     ],
+     [
+      "oysters",
+      "food quality",
+      "positive",
+      "sensual"
+     ],
+     [
+      "NULL",
+      "restaurant prices",
+      "positive",
+      "can't be beat"
+     ]
+    ],
+    "unreachable_quads": [
+     [
+      "NULL",
+      "restaurant prices",
+      "positive",
+      "can't be beat"
+     ]
+    ]
+   }
+  ]
+ },
+ "rest15/test": {
+  "sentences": 537,
+  "gold_quads": 795,
+  "sentence_coverage_pct": 99.81,
+  "unreachable_quads": 1,
+  "cases": [
+   {
+    "sentence": "Some Pineapple covered in a glaze of some kind and some pear tart thing Not impressive at all .",
+    "gold": [
+     [
+      "NULL",
+      "food style_options",
+      "negative",
+      "covered in a glaze of some kin"
+     ],
+     [
+      "NULL",
+      "food quality",
+      "negative",
+      "Not impressive"
+     ]
+    ],
+    "unreachable_quads": [
+     [
+      "NULL",
+      "food style_options",
+      "negative",
+      "covered in a glaze of some kin"
+     ]
+    ]
+   }
+  ]
+ },
+ "rest16/dev": {
+  "sentences": 316,
+  "gold_quads": 507,
+  "sentence_coverage_pct": 99.68,
+  "unreachable_quads": 1,
+  "cases": [
+   {
+    "sentence": "Small servings for main entree , i had salmon ( wasnt impressed ) girlfriend had chicken , it was good .",
+    "gold": [
+     [
+      "salmon",
+      "food quality",
+      "negative",
+      "wasnt impressed"
+     ],
+     [
+      "chicken",
+      "food quality",
+      "positive",
+      "good"
+     ],
+     [
+      "servings for main entree",
+      "food general",
+      "negative",
+      "Small"
+     ]
+    ],
+    "unreachable_quads": [
+     [
+      "servings for main entree",
+      "food general",
+      "negative",
+      "Small"
+     ]
+    ]
+   }
+  ]
+ },
+ "rest16/test": {
+  "sentences": 544,
+  "gold_quads": 799,
+  "sentence_coverage_pct": 99.82,
+  "unreachable_quads": 1,
+  "cases": [
+   {
+    "sentence": "It was clear he didn ’ t really care .",
+    "gold": [
+     [
+      "NULL",
+      "service general",
+      "negative",
+      "didn \\’ t really care"
+     ]
+    ],
+    "unreachable_quads": [
+     [
+      "NULL",
+      "service general",
+      "negative",
+      "didn \\’ t really care"
+     ]
+    ]
+   }
+  ]
+ }
+}
